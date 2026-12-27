@@ -1,0 +1,11 @@
+{
+  "name": "ai-cop-2036-world-station",
+  "version": "1.0.0",
+  "description": "World's First Global AI Police Station & Sovereign Defense Engine by ZENTRAQ GLOBAL (ZQ)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
+
