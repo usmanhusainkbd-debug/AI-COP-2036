@@ -1,0 +1,35 @@
+<svg width="800" height="320" viewBox="0 0 800 320" fill="none" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#33261b"/>
+      <stop offset="50%" stop-color="#1e281b"/>
+      <stop offset="100%" stop-color="#121711"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff3b0"/>
+      <stop offset="45%" stop-color="#f5c542"/>
+      <stop offset="100%" stop-color="#9c6b0e"/>
+    </linearGradient>
+    <linearGradient id="wingHolo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="320" rx="24" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="4"/>
+
+  <path d="M346 115 L210 55 L242 96 L198 92 L248 134 L210 144 L272 174 L344 160 Z" fill="url(#wingHolo)" stroke="#38bdf8" stroke-width="2.5"/>
+  <path d="M454 115 L590 55 L558 96 L602 92 L552 134 L590 144 L528 174 L456 160 Z" fill="url(#wingHolo)" stroke="#38bdf8" stroke-width="2.5"/>
+
+  <path d="M400 26 L474 56 V128 C474 185 442 226 400 245 C358 226 326 185 326 128 V56 L400 26 Z" fill="#141913" stroke="url(#goldGrad)" stroke-width="6"/>
+  <path d="M400 38 L462 64 V127 C462 177 434 214 400 231 C366 214 338 177 338 127 V64 L400 38 Z" fill="#1e281b" stroke="#8ea389" stroke-width="2"/>
+
+  <path d="M372 88 C372 70 384 58 400 58 C416 58 428 70 428 88 V105 L400 120 L372 105 V88 Z" fill="#242d20" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <path d="M378 88 H422 L416 98 H384 L378 88 Z" fill="#38bdf8"/>
+
+  <rect x="350" y="138" width="100" height="34" rx="8" fill="#121711" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <text x="400" y="161" text-anchor="middle" fill="#fff3b0" font-family="Segoe UI, sans-serif" font-size="20" font-weight="900" letter-spacing="2">AI COP</text>
+
+  <text x="400" y="276" text-anchor="middle" fill="#f5c542" font-family="Segoe UI, sans-serif" font-size="16" font-weight="900" letter-spacing="6">★★★  AI COP // 2036  ★★★</text>
+  <text x="400" y="300" text-anchor="middle" fill="#c2cfc0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="2">WORLD'S FIRST GLOBAL AI POLICE STATION • ZENTRAQ GLOBAL (ZQ)</text>
+</svg>
